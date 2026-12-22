@@ -14,7 +14,7 @@ It tracks torso angle: the hip-to-shoulder line measured from horizontal (90° i
 I set these ranges from coaching experience and adjusted them by trial and error on video. They aren't validated on labeled strokes.
 
 ## How to run it
-1. Install Python, then run `pip install opencv-python mediapipe numpy scipy`
+1. Install Python 3.10, 3.11, or 3.12 (newer versions won't work), then run `pip install -r requirements.txt`
 2. Create a `videos/` folder in the project and add a side-on erg video
 3. Run `python launcher.py`
 
